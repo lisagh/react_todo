@@ -48,7 +48,7 @@ class App extends Component {
                     value={this.state.content}
                     onChange={this.onChange}
                   />
-                  <MDBBtn> submit</MDBBtn>
+                  <MDBBtn type="submit"> submit</MDBBtn>
                 </form>
               </MDBCardBody>
             </MDBCard>
